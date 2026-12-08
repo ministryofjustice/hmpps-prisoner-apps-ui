@@ -39,7 +39,7 @@ export const APP_GROUP_CARDS: Record<string, AppGroupCard> = {
   },
   Kitchens: {
     image: '/assets/images/app-groups/kitchens.png',
-    description: 'Need description',
+    description: 'Ask about specific diets and general kitchen requests.',
   },
   Programmes: {
     image: '/assets/images/app-groups/programmes.png',
