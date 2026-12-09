@@ -23,7 +23,7 @@ export const APP_GROUP_CARDS: Record<string, AppGroupCard> = {
   },
   Gym: {
     image: '/assets/images/app-groups/gym.png',
-    description: 'Join the gym or book a session or course',
+    description: 'Join the gym or book a session or course.',
   },
   Healthcare: {
     image: '/assets/images/app-groups/healthcare.png',
